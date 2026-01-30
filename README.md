@@ -1,11 +1,13 @@
-RAG系统是一个基于知识库的项目。该项目包含核心功能模块、配置文件和Streamlit应用界面。项目结构清晰，包括config和core两个主要文件夹。虽然项目还处于初期阶段（仅一次初始提交），但已具备基本的项目框架。
+RAG系统是一个基于知识库的检索增强生成项目。该项目提供了一个完整的框架，包括核心功能模块、配置管理和Web应用界面。项目采用Python开发，使用Streamlit作为前端展示层。虽然项目仍处于初期阶段，但已具备了RAG系统所需的基本架构和项目组织结构。
 
-Main Function Points
+主要功能点
 知识库管理和存储功能
 RAG（检索增强生成）核心处理模块
-Streamlit 网页应用界面
+Streamlit网页应用交互界面
 可配置的系统参数设置
-Technology Stack
-Python 100%
-Streamlit（用于前端界面）
-标准Python依赖库（requirements.txt中定义）
+技术栈
+Python 100%（主要开发语言）
+Streamlit（前端网页应用框架）
+标准Python依赖库（在requirements.txt中定义）
+许可证
+未明确指定许可证
